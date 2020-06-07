@@ -10,6 +10,7 @@ The game is a classic rogue like, where you have a control over some character, 
 * Collectible armor that can protect character
 * Leveling system and experience points, gained for killing enemies
 * Destructible environment
+* Save and load
 
 ## What next?
 To learn key concepts, how to play the game, visit [controls](Controls) page.
