@@ -7,10 +7,13 @@ The map consist of two basic parts. Map is a rectangular with fixed amount of ro
 
 Let it will be `12` in our case. It will be a tiny map.
 
-Contents of `my_map.mapfile` now:
-```
+<details>
+  <summary>Contents of `my_map.mapfile` now:</summary>
+
+  ```
 12
-```
+  ```
+</details>
 
 ---
 Then you have to describe a map itself. Feel free to be as creative as you wish!
@@ -88,7 +91,7 @@ Let's build some map!
 #####
   ```
   
-</details>
-
 Let's see, how this map looks like in game:
 <img width="912" alt="image" src="https://user-images.githubusercontent.com/23358195/83974562-e247d100-a8f6-11ea-8cb9-f582d10db639.png">
+
+</details>
