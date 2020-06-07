@@ -13,5 +13,5 @@ To pick up items you just have to step on it (in case you have enough space in i
 
 ## Other
 - `ESC` – exit game (game will be saved automatically)
-– `P` – pause
+- `P` – pause
 - `R` – restart
