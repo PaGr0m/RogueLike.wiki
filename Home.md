@@ -11,6 +11,11 @@ The game is a classic rogue like, where you have a control over some character, 
 * Leveling system and experience points, gained for killing enemies
 * Destructible environment
 
+## What next?
+To learn key concepts, how to play the game, visit [controls](Controls) page.
+
+If you want know more about enemies, weapons or loot, check those pages: [bestiary](Bestiary), [weapons](Weapons-and-armor), [loot](Items)
+
 ## Authors
 Евгений Кравченко https://github.com/ZhekehZ
 
