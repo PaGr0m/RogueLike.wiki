@@ -12,6 +12,9 @@ The game is a classic rogue like, where you have a control over some character, 
 
 ## Authors
 Евгений Кравченко https://github.com/ZhekehZ
+
 Громов Павел https://github.com/PaGr0m
+
 Картышева Елена https://github.com/karl-crl
+
 Чори Александр https://github.com/HarmlessEvil
