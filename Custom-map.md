@@ -28,7 +28,9 @@ You can use the following symbols as building blocks:
 
 Let's build some map!
 
-Example contents of `my_map.mapfile`:
+<details>
+<summary>Example contents of `my_map.mapfile`:<summary/>
+
 ```
 12
 ############
@@ -85,6 +87,7 @@ Example contents of `my_map.mapfile`:
 #---#
 #####
 ```
+</details>
 
 Let's see, how this map looks like in game:
 <img width="912" alt="image" src="https://user-images.githubusercontent.com/23358195/83974562-e247d100-a8f6-11ea-8cb9-f582d10db639.png">
