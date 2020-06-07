@@ -1,1 +1,1 @@
-> [Home](Home) • [Bestiary](Bestiary) • [Controls](Controls) • [Items](Items) • [Weapons and armor](Weapons-and-armor)
+[Home](Home) • [Bestiary](Bestiary) • [Controls](Controls) • [Items](Items) • [Weapons and armor](Weapons-and-armor)
