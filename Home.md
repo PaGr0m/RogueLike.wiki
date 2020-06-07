@@ -17,6 +17,8 @@ To learn key concepts, how to play the game, visit [controls](Controls) page.
 
 If you want know more about enemies, weapons or loot, check those pages: [bestiary](Bestiary), [weapons](Weapons-and-armor), [loot](Items)
 
+To get more fun and get along with our `.mapfile` format, try to build your own map! We have a [tutorial](Custom-map) for this case.
+
 ## Authors
 Евгений Кравченко https://github.com/ZhekehZ
 
