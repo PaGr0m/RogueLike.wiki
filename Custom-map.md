@@ -86,7 +86,7 @@ Let's build some map!
   #---########
   #---#
   #####
-```
+  ```
 </details>
 
 Let's see, how this map looks like in game:
