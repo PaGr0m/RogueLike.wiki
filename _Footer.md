@@ -1,1 +1,1 @@
-[Home](Home) • [Controls](Controls) • [Bestiary](Bestiary) • [Weapons and armor](Weapons-and-armor)  • [Items](Items)
+[Home](Home) • [Controls](Controls) • [Bestiary](Bestiary) • [Weapons and armor](Weapons-and-armor)  • [Items](Items) • [Custom map](Custom-map)
