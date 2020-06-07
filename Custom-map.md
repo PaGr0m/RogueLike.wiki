@@ -16,14 +16,14 @@ Contents of `my_map.mapfile` now:
 Then you have to describe a map itself. Feel free to be as creative as you wish!
 
 You can use the following symbols as building blocks:
-|Symbol|Title   |Description|
-|------|--------|-----------|
-|`#`   | Wall   | Walls may be destroyed by fireball, but it is a the most common type of obstacle|
-|`-`   | Grass  | Empty space on map. Player and all other actors may walk here|
-|`~`   | Water  | It is also empty space like grass, however when player walks in water, he loses half of his speed|
-|`p`   | Player | This is a spawn point for a player. When you load this map, die or restart, player will spawn exactly at this position. When there is 0 or more than one spawn position, behavior is undefined|
-|`z`   | Zombie | Spawn position for zombie|
-|`s`   | Slime  | Spawn position for slime|
+|Symbol |Title   |Description|
+|-------|--------|-----------|
+|`#`    | Wall   | Walls may be destroyed by fireball, but it is a the most common type of obstacle|
+|`-`    | Grass  | Empty space on map. Player and all other actors may walk here|
+|`~`    | Water  | It is also empty space like grass, however when player walks in water, he loses half of his speed|
+|`p`    | Player | This is a spawn point for a player. When you load this map, die or restart, player will spawn exactly at this position. When there is 0 or more than one spawn position, behavior is undefined|
+|`z`    | Zombie | Spawn position for zombie|
+|`s`    | Slime  | Spawn position for slime|
 |` `(whitespace)   | Bedrock| |
 
 Let's build some map!
