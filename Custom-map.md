@@ -24,7 +24,7 @@ You can use the following symbols as building blocks:
 |`p`    | Player | This is a spawn point for a player. When you load this map, die or restart, player will spawn exactly at this position. When there is 0 or more than one spawn position, behavior is undefined|
 |`z`    | Zombie | Spawn position for zombie|
 |`s`    | Slime  | Spawn position for slime|
-|` `(space)| Bedrock| |
+|` `    | Bedrock| Obstacle that cannot be broken. All unused space will be filled with bedrock|
 
 Let's build some map!
 
