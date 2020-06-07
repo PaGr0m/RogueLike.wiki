@@ -9,6 +9,7 @@ The game is a classic rogue like, where you have a control over some character, 
 * Different attacking spells
 * Collectible armor that can protect character
 * Leveling system and experience points, gained for killing enemies
+* Destructible environment
 
 ## Authors
 Евгений Кравченко https://github.com/ZhekehZ
