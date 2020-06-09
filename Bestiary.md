@@ -12,7 +12,7 @@ The best tactic against this enemy is keeping a distance and fire to them before
 - _EXP:_ 1-3
 
 ## Slime
-<img width=250 height=250 alt="Zombie" src="https://github.com/PaGr0m/RogueLike/raw/wiki/resources/gif/slime.gif" align="right">
+<img width=250 height=250 alt="Slime" src="https://github.com/PaGr0m/RogueLike/raw/wiki/resources/gif/slime.gif" align="right">
 
 Humble, but dangerous enemy. They are more rare than zombies, but you should be aware of them anyway! Despite that they will try to run away from player, it's better not try to catch them. Slimes deal average damage, when they have to fight and their poisonous blood applies a "Confusion" spell to the player.
 
