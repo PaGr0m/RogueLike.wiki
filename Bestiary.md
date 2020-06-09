@@ -1,7 +1,7 @@
 There are multiple types of enemies in this game. All enemies are differ from each other by behavior, damage and they might cause some additional effects when fighting with them.
 
 ## Zombie
-<img width="320" alt="Zombie" src="https://user-images.githubusercontent.com/23358195/83967640-24a7e880-a8cc-11ea-90f9-9040a0b6423f.png" align="right">
+<img width=250 height=250 alt="Zombie" src="https://raw.githubusercontent.com/PaGr0m/RogueLike/wiki/resources/gif/zombie.gif" align="right">
 
 This is a basic type of enemy in the game. They are pretty aggressive and start attacking player as soon as you will get in their line of sight. Zombies are pretty blind, though.
 
