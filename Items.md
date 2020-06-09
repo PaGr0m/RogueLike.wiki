@@ -1,7 +1,7 @@
 There are some cool items that you can find all over the dungeons.
 
 ### Med-kit
-<img width="211" alt="Medkit" src="https://user-images.githubusercontent.com/23358195/83969461-d5b48000-a8d8-11ea-81a0-1701734c191a.png" align="left">
+<img width=220 height=220 alt="Medkit" src="https://github.com/PaGr0m/RogueLike/raw/wiki/resources/gif/medkit.gif" align="left">
 
 There are three types of med-kits in the game.
 
@@ -14,7 +14,7 @@ _But how do I know, how much HP will restore med-kit, which I found?_ – There 
 _N.B._ For your safety, you can't use med-kit, when you have full HP
 
 ### Teleport
-<img width="331" alt="Teleport" src="https://user-images.githubusercontent.com/23358195/83969830-d2ba8f00-a8da-11ea-8b28-bb84b07cb56a.png" align="right">
+<img width=220 height=220 alt="Teleport" src="https://github.com/PaGr0m/RogueLike/raw/wiki/resources/gif/teleport.gif" align="right">
 
 A nice way of exploring the world is to visit the places, where you have already been to start your journey in another direction. But the map is very big, how can I come back, if I traveled a lot?
 
@@ -25,7 +25,7 @@ How to use it? Firstly, you have to mark the destination, where do you want to t
 It also has a tactical advantage: you can make angry a lot of enemies and then just teleport behind their backs to destroy everyone!
 
 ### Armor
-<img width="274" alt="Armor-collectible" src="https://user-images.githubusercontent.com/23358195/83970155-c6cfcc80-a8dc-11ea-9d5a-1a9e4622673a.png" align="left">
+<img width=220 height=220 alt="Armor-collectible" src="https://github.com/PaGr0m/RogueLike/raw/wiki/resources/gif/armor.gif" align="left">
 
 One of the most rare and valuable items in the game is armor. Fining any of these guarantees you a great advantage till the end of the game.
 
